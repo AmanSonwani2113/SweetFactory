@@ -1,0 +1,355 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+ 
+
+.border:hover{
+    border: 2px solid black;
+}
+
+.spanPara{
+    margin-left:35px;
+}
+.location-icon>i{
+    padding:0;
+    font-size:1.5rem;
+}
+
+
+.navbar{
+    height: 70px;
+    padding : 5px 20px 5px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+.inpSec{
+    padding-left: 5px;
+    height: 45px;
+    width : 600px;
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 5px;
+   
+}
+
+.selectOp{
+    
+    height: 100%;
+    width : 10%;
+border: none;
+outline: none;
+cursor: pointer;
+    
+}
+
+.searchBar{
+   
+    padding-left: 10px;
+    font-weight: bolder;
+    width: 80%;
+    height: 45px;
+    border:none;
+    border-radius:5px 0px 0px 5px ;
+    outline: none;
+}
+.searchBtn{
+    font-size: 20px;
+    padding: 10px;
+    height: 100%;
+    width: 10%;
+background-color: rgba(255, 128, 0, 0.915);;
+border:none;
+border-radius: 0px 5px 5px 0px;
+font-weight: bolder;
+cursor: pointer;
+}
+
+.cart{
+    padding: 10px;
+}
+.cart>i{
+    font-size: 25px;
+}
+
+.login-signUp{
+    display: flex;
+    font-size: 1.4rem;
+    font-weight:400;
+}
+.login:hover{
+   color: rgba(91, 88, 88, 0.875);
+}
+.signUp:hover{
+    color: rgba(91, 88, 88, 0.875);
+}
+
+/* ----------------------------------Header 2---------------------------------------*/
+.nav2{
+    height: 45px;
+    border-bottom: 1px solid black; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px 5px 20px;
+    background-color:#131A22;
+}
+.nav2>a{
+    color: white;
+    font-size: 1.15rem;
+    padding: 10px;
+}
+.nav2>a:hover{
+    border: 1px solid white;
+}
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------------------------Footer---------------------------- */
+
+.footer{
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color : white;
+    background-color: #232F3E;
+}
+
+.footer-item{
+    padding : 10px;
+    height: 220px;
+}
+.footer-item>ul>li{
+    padding: 5px;
+}
+.foter-heading{
+font-size: 20px;
+font-weight: bolder;
+padding: 5px;
+}
+
+.listItem{
+    text-decoration:none;
+    color: rgba(228, 222, 222, 0.951);
+}
+.footer-copyRight{
+    height: 60px;
+    color: white;
+    background-color:  #131A22;
+    text-align: center;
+    padding: 15px;
+}
+.footer-copyRight>div>a{
+    color: white;
+    padding: 5px;
+    margin-right: 15px;
+}
+.footer-copyRight-item{
+    padding: 10px;
+}
+
+.last>i{
+    font-size: 20px;
+}
+
+/* header{
+    width:100%;
+    position: fixed;top:0;
+} */
+
+
+
+
+.hero{
+    height: 450px;
+    width :100%;
+    background-image: url(amazonHero.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    
+}
+.left-arrow{
+    height: 100px;
+    width  :80px; 
+    display:flex;
+    justify-content: center;
+    align-items: center; 
+    margin-bottom : 200px;
+    margin-right: 90px;
+    
+    
+}
+
+.right-arrow{
+    height: 100px;
+    width  :80px;
+    display:flex;
+    justify-content: center;
+    align-items: center; 
+    margin-bottom : 200px;
+    margin-left: 90px;
+    
+}
+.lg-icon{
+    font-size: 70px;
+    color: rgba(238, 231, 231, 0.648);
+    cursor: pointer;
+}
+.lg-icon:hover{
+    color: rgba(134, 134, 134, 0.715);
+}
+.welcome{
+    height: 50px;
+    width : 70%;
+    color: black;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    border-radius: 15px;
+    align-items: center;
+    margin-bottom : 40px;
+    
+}
+.welcome>p{
+    display: inline;
+    font-size : 1.15rem;
+    font-weight: bolder;
+}
+/* ----------------------------------------------food items---------------------------------- */
+.food-items{
+    height: 200px;
+    /* border: 1px solid black; */
+    border-radius: 15px ; 
+    padding: 0px 10px 0px 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.food{
+    height: 75%;
+    width : 15%;
+    border : 1px solid black;
+    border-radius: 15px;
+}
+.food1{
+    background-image: url(samosa.jpg);
+    background-size: cover;
+}
+.imagePara{
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bolder;
+    padding:10px; 
+}
+.food2{
+    background-image: url(dhokla.jpg);
+    background-size: cover;
+}
+.food3{
+    background-image: url(biryani.jpg);
+    background-size: cover;
+}
+.food4{
+    background-image: url(Pannir_kabab.jpg);
+    background-size: cover;
+}
+.food5{
+    background-image: url(Pizza.jpg);
+    background-size: cover;
+}
+.food6{
+    background-image: url(Burger.jpg);
+    background-size: cover;
+}
+
+
+.food:hover{
+    border: 3px solid  rgba(255, 128, 0, 0.915);
+}
+
+
+.food-image{
+    height: 100%;
+    width : 100%;
+    border-radius: 15px;
+}
+/* ---------------------------------------Section cards---------------------------------- */
+
+
+.cards{
+    height: 430px;
+    width : 20%;
+    border-radius: 10px;
+    display : flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    cursor: pointer;
+
+}
+.cards:hover{
+    box-shadow: 10px 10px 4px black;
+}
+
+.card-header{
+    height :15%;
+}
+.imageContainer{
+    height :70%;
+    padding : 5px;
+    border-radius: 15px;
+}
+
+
+.seeM{
+    height: 15%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.seeM:hover{
+    text-decoration: underline;
+}
+
+.image>image{
+   width :40%;
+}
+
+
+
+.card-block{
+    display:flex;
+    justify-content:space-evenly;
+    padding: 15px;
+    background-color: rgba(239, 235, 235, 0.903);
+
+}
+
+
+
+.logo{
+    font-size: 30px;
+    color: rgba(255, 128, 0, 0.915);
+}
